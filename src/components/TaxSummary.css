@@ -1,0 +1,67 @@
+.tax-summary-container {
+  background-color: #f4f6f8;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.8s ease;
+}
+
+.tax-summary-container h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.chart-and-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.circular-chart {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.circular-chart svg {
+  transform: rotate(-90deg);
+}
+
+.circular-chart .bg {
+  fill: none;
+  stroke: #e6e6e6;
+}
+
+.circular-chart .progress {
+  fill: none;
+  stroke: #007bff;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.percentage-text {
+  fill: #007bff;
+  font-size: 20px;
+  font-weight: bold;
+  transform: rotate(90deg);
+}
+
+.tax-info p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #555;
+}
+
+.tax-info p strong {
+  color: #333;
+}
